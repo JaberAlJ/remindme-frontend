@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+# RemindMe Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is the frontend for the RemindMe application. It's built with React and designed to be super easy to use. It's for small reminders for work or personal use. It has a dashboard to view all your reminders, and you can add, edit, or delete reminders.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- **Dashboard**: A clean view of all your pending and completed reminders.
+- **Smart Filtering**: Filter by category (Personal, Work, etc.) or Priority (High, Medium, Low).
+- **Quick Search**: Find any reminder instantly by typing its name.
+- **Dynamic Sort**: View your tasks from oldest to newest or vice versa.
+- **Cool Notifications**: Get real-time feedback with `react-hot-toast` (no more boring alerts!).
+- **Profile Page**: See your info and even your current location (automatically detected!).
+- **Mobile Friendly**: Works great on your phone or your computer.
 
-### `npm start`
+## Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **React**: The heart of our frontend.
+- **Redux Toolkit**: Manages our app state like a pro.
+- **Reactstrap & Bootstrap**: Makes everything look pretty and professional.
+- **Lucide Icons**: Beautiful, lightweight icons.
+- **Axios**: For talking to our backend API.
+- **React Hook Form & Yup**: Handles our forms and validation with ease.
+- **React Hot Toast**: For toast notifications.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## How to Run
 
-### `npm test`
+1. **Clone the repo**.
+2. **Install dependencies**:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+```
 
-### `npm run build`
+3. **Setup your environment**: Create a `.env` file in the root folder (see below).
+4. **Start the app**:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm start
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Your browser should open at `http://localhost:3000`!
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## What to Setup Before Running
 
-### `npm run eject`
+You'll need a `.env` file with these variables:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```env
+REACT_APP_BACKEND_API_URL=http://localhost:3001/api
+REACT_APP_GEO_API_KEY=at_your_geoipify_key
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## App Flow
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. **Landing**: You start at the Login or Register page.
+2. **Auth**: Redux saves your token and user info once you're logged in.
+3. **Dashboard**: The app fetches your reminders from the backend and displays them.
+4. **Interactions**: When you add or delete a reminder, we update the backend and show you a nice toast notification!
+5. **Profile**: Check your details and let the app detect your IP and location.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Project Structure
 
-## Learn More
+- `src/components/`: Reusable parts like the `Navigation` and `ReminderCard`.
+- `src/features/`: Redux logic (slices) for auth and reminders.
+- `src/views/`: Main pages like `Dashboard`, `Login`, and `Profile`.
+- `src/validations/`: Schemas for form validation.
+- `src/utils/`: Shared constants and helper functions.
+- `src/App.js`: The main router and layout.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## References
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [React.js](https://react.dev/)
+- [Redux Toolkit](https://redux-toolkit.js.org/)
+- [Reactstrap](https://reactstrap.github.io/)
+- [React Hot Toast](https://react-hot-toast.com/)
+- [Geo IPify](https://www.ipify.org/)

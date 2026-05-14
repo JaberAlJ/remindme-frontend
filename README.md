@@ -49,6 +49,8 @@ REACT_APP_BACKEND_API_URL=http://localhost:3001/api
 REACT_APP_GEO_API_KEY=at_your_geoipify_key
 ```
 
+- Sign up for [GeoIPify](https://www.ipify.org/) to get an API key
+
 ## App Flow
 
 1. **Landing**: You start at the Login or Register page.

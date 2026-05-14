@@ -7,6 +7,7 @@ import Login from "./views/Login";
 import Register from "./views/Register";
 import Dashboard from "./views/Dashboard";
 import Profile from "./views/Profile";
+import About from "./views/About";
 import { Toaster } from "react-hot-toast";
 
 const ProtectedRoute = ({ children }) => {
@@ -27,6 +28,7 @@ function App() {
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/about" element={<About />} />
           <Route
             path="/dashboard"
             element={

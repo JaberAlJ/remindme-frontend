@@ -53,6 +53,11 @@ const Navigation = () => {
 
         {/* Right Actions */}
         <Nav className={user ? "" : "ml-auto"} navbar>
+          <NavItem className="mx-2">
+            <NavLink tag={Link} to="/about" className="font-weight-bold">
+              About
+            </NavLink>
+          </NavItem>
           {user ? (
             <NavItem className="d-flex align-items-center">
               <Button
